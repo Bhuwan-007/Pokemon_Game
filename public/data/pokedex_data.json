@@ -16,6 +16,14 @@
     "timestamp": "2025-10-09T09:08:28.212Z"
   },
   {
+    "id": 6,
+    "name": "Charizard",
+    "note": "Charmainder",
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/6.gif",
+    "submitted_by": "Moksh",
+    "timestamp": "2025-10-11T16:25:39.049Z"
+  },
+  {
     "id": 7,
     "name": "squirtle",
     "note": "water emitting turtle",
@@ -32,12 +40,28 @@
     "timestamp": "2025-10-10T17:58:53.424Z"
   },
   {
+    "id": 150,
+    "name": "Mewtwo",
+    "note": "It was created by a scientist after years of horrific gene splicing and DNA engineering experiments.",
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/150.gif",
+    "submitted_by": "Bhavya",
+    "timestamp": "2025-10-14T08:16:47.556Z"
+  },
+  {
     "id": 190,
     "name": "Aipom",
     "note": "the design is cool ngl",
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/190.gif",
     "submitted_by": "Bhuwan",
     "timestamp": "2025-10-10T11:08:41.937Z"
+  },
+  {
+    "id": 249,
+    "name": "Lugia",
+    "note": "It is said that this Pokémon quietly spends its time deep at the bottom of the sea because its wings are too powerful to be used in flight.",
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/249.gif",
+    "submitted_by": "Bhavya",
+    "timestamp": "2025-10-13T07:05:37.808Z"
   },
   {
     "id": 257,
@@ -70,6 +94,14 @@
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/491.gif",
     "submitted_by": "MDSingh",
     "timestamp": "2025-10-10T09:36:15.693Z"
+  },
+  {
+    "id": 493,
+    "name": "Arceus",
+    "note": "Mythology says it was the progenitor, the Pokémon that shaped the universe with its 1,000 arms.",
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/493.gif",
+    "submitted_by": "ManandeepSingh",
+    "timestamp": "2025-10-26T14:15:40.483Z"
   },
   {
     "id": 656,
